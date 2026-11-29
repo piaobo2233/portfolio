@@ -3,38 +3,92 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="陈帅的 UE5 玩法、虚拟场景与游戏工具作品集。">
-  <title>陈帅｜UE5 作品集</title>
+  <meta name="description" content="陈帅的 UE5 玩法开发作品集，含实机演示、动画蓝图、游戏翻译工具与场景作品。">
+  <title>陈帅 · UE5 开发作品集</title>
   <style>
-    :root{--paper:#f6f3ec;--white:#fffefa;--ink:#183246;--muted:#536471;--rule:#cbd3d1;--rust:#ae553a;--wash:#e9eeeb;--shadow:0 18px 45px rgba(24,50,70,.09)}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 "Microsoft YaHei","PingFang SC",sans-serif}a{color:inherit}button{font:inherit}img,video{max-width:100%;display:block}h1,h2,h3,p{margin-top:0}h1,h2,h3,.serif{font-family:"Songti SC","SimSun",serif}h1{font-size:clamp(3rem,8vw,6.6rem);line-height:1.12;letter-spacing:-.05em;margin:25px 0 20px}h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.2;letter-spacing:-.025em;margin-bottom:14px}h3{font-size:1.7rem;line-height:1.25;margin-bottom:12px}p{margin-bottom:16px}.wrap{width:min(1180px,calc(100% - 48px));margin:auto}.skip{position:absolute;left:-9999px;top:8px;padding:8px;background:var(--white);z-index:10}.skip:focus{left:8px}.site-head{border-bottom:1px solid var(--rule);background:var(--paper)}.nav{display:flex;justify-content:space-between;align-items:center;gap:24px;min-height:76px}.brand{font-family:"Songti SC","SimSun",serif;font-weight:700;font-size:1.35rem;text-decoration:none;white-space:nowrap}.brand span{display:inline-block;width:9px;height:9px;background:var(--rust);border-radius:50%;margin-left:8px}.nav-links{display:flex;flex-wrap:wrap;gap:23px;font-size:.91rem}.nav-links a{text-decoration:none}.nav-links a:hover,.text-link:hover{color:var(--rust)}.hero{padding:90px 0 72px;display:grid;grid-template-columns:minmax(0,1fr) 265px;align-items:end;gap:60px}.eyebrow,.section-id,.kicker,.tag,.meta{font-size:.76rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}.eyebrow,.section-id,.kicker{color:var(--rust)}.hero h1 em{font-style:normal;color:var(--rust)}.lead{font-size:1.15rem;max-width:630px;color:var(--muted)}.hero-side{border-left:2px solid var(--rust);padding-left:22px;margin-bottom:12px}.hero-side p{margin:8px 0;font-size:.9rem}.btn-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:45px;padding:9px 18px;border:1px solid var(--ink);text-decoration:none;font-weight:700;font-size:.9rem;transition:transform .18s,background .18s,color .18s}.btn:hover{transform:translateY(-2px)}.btn-primary{background:var(--ink);color:var(--white)}.btn-primary:hover{background:var(--rust);border-color:var(--rust)}.btn-soft{background:transparent}.section{padding:78px 0;border-top:1px solid var(--rule)}.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:30px}.section-head p{max-width:540px;color:var(--muted);margin:0}.work-card{background:var(--white);border:1px solid var(--rule);box-shadow:var(--shadow);margin-bottom:26px}.work-top{display:grid;grid-template-columns:1fr 1.18fr}.work-copy{padding:clamp(26px,4vw,52px)}.count{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--rule);padding-bottom:16px;margin-bottom:30px}.count .meta{color:var(--muted)}.work-copy p{color:var(--muted)}.feature-list{padding-left:20px;margin:20px 0;color:var(--ink)}.feature-list li{margin:7px 0}.feature-list li::marker{color:var(--rust)}.tags{display:flex;flex-wrap:wrap;gap:7px;margin:23px 0}.tag{letter-spacing:.03em;padding:5px 9px;background:var(--wash);color:var(--ink)}.work-media{min-height:370px;background:#dbe3e1}.work-media video{width:100%;height:100%;max-height:540px;object-fit:cover;background:#12232e}.work-media img{width:100%;height:100%;object-fit:cover}.work-card.alt .work-top{grid-template-columns:1.18fr 1fr}.work-card.alt .work-media{order:-1}.aside-note{font-size:.82rem;color:var(--muted);border-left:2px solid var(--rust);padding-left:12px;margin-top:20px}.mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}.mini-grid .work-card{margin:0}.mini-grid .work-media{min-height:240px;height:270px}.mini-grid .work-copy{padding:28px}.mini-grid h3{font-size:1.45rem}.tool-panel{display:grid;grid-template-columns:220px 1fr;gap:35px;align-items:center;background:var(--ink);color:var(--white);padding:40px;margin-top:28px}.tool-mark{width:180px;height:180px;object-fit:contain;background:#f2ece0;padding:20px}.tool-panel p{color:#d2dfe2}.tool-panel .tag{background:#2e5164;color:#f5eee1}.tool-panel .text-link{color:#fff;border-bottom:1px solid #91afb5}.text-link{text-decoration:none;border-bottom:1px solid var(--ink);font-weight:700;padding-bottom:2px}.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.gallery button{border:1px solid var(--rule);padding:0;background:var(--white);color:var(--ink);cursor:zoom-in;text-align:left}.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover}.gallery span{display:block;padding:10px 12px;font-size:.82rem}.gallery button:hover{box-shadow:var(--shadow)}.extras{display:grid;grid-template-columns:1fr 1fr;gap:24px}.extras details{border:1px solid var(--rule);background:var(--white);padding:15px}.extras summary{cursor:pointer;font-weight:700}.extras video{width:100%;margin-top:14px}.resume-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.resume-grid a{display:flex;flex-direction:column;min-height:150px;justify-content:space-between;background:var(--white);border:1px solid var(--rule);padding:20px;text-decoration:none;transition:background .18s,transform .18s}.resume-grid a:hover{background:#e9eeeb;transform:translateY(-2px)}.resume-grid strong{font-family:"Songti SC","SimSun",serif;font-size:1.35rem}.resume-grid span{font-size:.82rem;color:var(--rust)}.foot{background:var(--ink);color:#ecf3ee;padding:42px 0;margin-top:70px}.foot-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot a{color:#ecf3ee}.foot p{margin:0;font-size:.9rem}dialog{border:0;padding:0;background:transparent;max-width:94vw;max-height:94vh;box-shadow:0 22px 80px #0009}dialog::backdrop{background:#0a1822dd}dialog img{max-height:85vh;max-width:90vw;object-fit:contain}dialog button{position:absolute;right:6px;top:6px;border:0;background:var(--white);color:var(--ink);padding:5px 12px;cursor:pointer}
-    h1{font-size:clamp(3rem,6.8vw,5rem)}
-    .fps-media{background:#142c3b}.fps-media video{height:auto;aspect-ratio:16/9;object-fit:contain}.fps-shots{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px}.fps-shots a{display:block;background:var(--white);text-decoration:none;overflow:hidden}.fps-shots img{width:100%;height:105px;object-fit:cover}.fps-shots span{display:block;padding:7px 10px;font-size:.78rem;font-weight:700}.fps-shots a:hover span{color:var(--rust)}
-    @media(max-width:900px){.hero{grid-template-columns:1fr;gap:18px;padding:65px 0}.hero-side{max-width:600px}.work-top,.work-card.alt .work-top{grid-template-columns:1fr}.work-card.alt .work-media{order:0}.work-media{min-height:0}.work-media video{height:auto;max-height:none}.fps-art{min-height:350px}.gallery{grid-template-columns:repeat(2,1fr)}}
-    @media(max-width:620px){.wrap{width:min(100% - 32px,1180px)}.nav{align-items:flex-start;padding:18px 0;flex-direction:column;gap:9px}.nav-links{gap:13px}.hero{padding:52px 0}.section{padding:55px 0}.section-head{display:block}.mini-grid,.extras,.resume-grid,.tool-panel{grid-template-columns:1fr}.tool-panel{padding:28px}.tool-mark{width:120px;height:120px}.work-copy{padding:24px}.gallery{gap:9px}.gallery span{font-size:.74rem}.foot{margin-top:50px}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
-  .implementation-shots{padding:20px;display:grid;align-content:center;gap:18px;background:#e9eeeb}.implementation-shots button{padding:0;border:1px solid var(--rule);background:var(--white);cursor:zoom-in;text-align:left;color:var(--ink)}.implementation-shots img{width:100%;height:auto}.implementation-shots span{display:block;padding:9px 12px;font-size:.82rem}.tool-gallery{grid-template-columns:1fr 1fr;margin-top:22px}.tool-gallery img{aspect-ratio:auto;object-fit:contain}.tool-gallery button{align-self:start}@media(max-width:620px){.tool-gallery{grid-template-columns:1fr}.implementation-shots{padding:12px}}
+    :root { color-scheme: light; --ink: #20262b; --muted: #535e65; --link: #185581; --line: #d9dfe1; }
+    * { box-sizing: border-box; }
+    body { max-width: 54rem; margin: auto; padding: 0 clamp(1rem, 5vw, 3rem); color: var(--ink); background: white;
+      font: 1rem/1.7 "PingFang SC", "Microsoft YaHei", sans-serif; overflow-wrap: anywhere; }
+    header { padding: clamp(1.5rem, 5vw, 3rem) 0 1rem; }
+    h1, h2, h3, p { margin: 0; }
+    h1 { font: bold clamp(1.9rem, 4vw, 2.8rem)/1.25 "Songti SC", SimSun, serif; }
+    h2 { font-size: 1.4rem; line-height: 1.4; }
+    h3 { font-size: 1.16rem; line-height: 1.5; }
+    header p { color: var(--muted); }
+    p { margin-top: .45rem; }
+    a { color: var(--link); text-underline-offset: .2em; }
+    :focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+    nav, .links { display: flex; flex-wrap: wrap; column-gap: 1.25rem; }
+    nav { margin-top: .35rem; }
+    nav a, .links a { display: inline-flex; min-height: 44px; align-items: center; }
+    section, footer { border-top: 1px solid var(--line); padding: 1.45rem 0; }
+    article { margin-top: 1.15rem; }
+    article + article { border-top: 1px solid var(--line); padding-top: 1.35rem; margin-top: 1.5rem; }
+    video { display: block; width: 100%; aspect-ratio: 16/9; background: #20262b; margin-top: .85rem; }
+    .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; margin-top: .8rem; }
+    .gallery a { display: block; }
+    .gallery img { width: 100%; aspect-ratio: 16/10; object-fit: cover; display: block; background: #f3f5f5; }
+    .gallery span { display: block; padding: .35rem 0; }
+    @media (min-width: 48rem) { .gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+    @media (max-width: 24rem) { nav, .links { column-gap: 1rem; } }
   </style>
 </head>
 <body>
-  <a class="skip" href="#main">跳到正文</a>
-  <header class="site-head"><div class="wrap nav"><a class="brand" href="#top">陈帅 · 作品集<span aria-hidden="true"></span></a><nav class="nav-links" aria-label="主导航"><a href="#ue5">UE5 作品</a><a href="#tools">游戏工具</a><a href="#visual">视觉练习</a><a href="#contact">联系与仓库</a></nav></div></header>
+  <header id="top">
+    <h1>陈帅 · UE5 开发作品集</h1>
+    <p>2027 届虚拟现实技术本科 · 郑州<br>求职方向：UE5 玩法开发、客户端开发</p>
+    <nav aria-label="作品集目录">
+      <a href="#ue5">玩法项目</a><a href="#tools">游戏工具</a><a href="#visual">场景与动画</a><a href="#contact">联系</a>
+    </nav>
+  </header>
   <main id="main">
-    <section class="wrap hero" id="top"><div><div class="eyebrow">2027 届 · 虚拟现实技术本科</div><h1>让想法<br>成为<em>可体验</em>的作品。</h1><p class="lead">我关注 UE5 玩法交互、虚拟场景与游戏相关工具。这里展示个人项目、课程实践和开发过程，说明实际完成的功能与个人贡献。</p><div class="btn-row"><a class="btn btn-primary" href="#ue5">浏览作品 <span aria-hidden="true">↗</span></a><a class="btn btn-soft" href="#contact">联系与仓库</a></div></div><aside class="hero-side"><div class="eyebrow">陈帅 / 郑州</div><p>求职方向：UE5 玩法开发、客户端开发。</p><p>具备 C / C++ 基础，有 UE5 C++、蓝图与 AI 辅助开发实践。</p><p><a class="text-link" href="mailto:2427676334@qq.com">联系我 ↗</a></p></aside></section>
-    <section class="section" id="ue5"><div class="wrap"><div class="section-head"><div><span class="section-id">01 / UE5 WORK</span><h2>UE5 玩法与场景</h2></div><p>优先展示与岗位最相关的可运行项目，说明我实际完成的功能与个人改动。</p></div>
-      <article class="work-card" id="third-person"><div class="work-top"><div class="work-copy"><div class="count"><span class="kicker">C++ 玩法实践</span><span class="meta">2026.09 · 1个月</span></div><h3>第三人称射击与机动原型</h3><p>在课程实践基础上扩展 C++ 功能，完成移动、射击、八向冲刺、滑铲及基础蹬墙跳，并在编辑器中运行验证。</p><ul class="feature-list"><li>参与机动规则设计、C++ 修改、资源配置及运行调试。</li><li>结合动画蒙太奇完成步枪 / 空手切换，设置动作触发限制。</li><li>使用动画状态机与姿态混合衔接持枪、空手及机动动作。</li></ul><div class="tags"><span class="tag">UE5 C++</span><span class="tag">动画蓝图</span><span class="tag">CharacterMovement</span><span class="tag">射线检测</span></div><p class="aside-note">右侧展示本人提供的项目实现截图，可点击查看原尺寸。射击与机动功能已运行验证，截图用于说明动画组织结构。</p></div><div class="implementation-shots"><button type="button" data-full="media/tps-state-machine.webp" data-alt="第三人称原型动画状态机"><img src="media/tps-state-machine.webp" alt="站立、蹲伏、跳跃、冲刺、蹬墙跳、空中与落地之间的动画状态转换"><span>动画状态机 · 点击放大 ↗</span></button><button type="button" data-full="media/tps-animation-graph.webp" data-alt="第三人称原型动画姿态混合图"><img src="media/tps-animation-graph.webp" alt="缓存姿态、骨骼分层混合与蒙太奇槽位构成的动画图"><span>姿态混合与蒙太奇槽位 · 点击放大 ↗</span></button></div></div></article>
-      <article class="work-card"><div class="work-top"><div class="work-copy"><div class="count"><span class="kicker">玩法练习</span><span class="meta">2026.10 - 至今</span></div><h3>第一人称 FPS 演示</h3><p>基于 UE5 蓝图和课程教程搭建射击玩法，并在 PIE 中跑通玩家与僵尸的交互链路。</p><ul class="feature-list"><li>瞄准、射击、换弹与 HUD 反馈。</li><li>僵尸追踪、攻击、受击与死亡。</li><li>个人完成切枪系统与两把武器的表现差异。</li></ul><div class="tags"><span class="tag">Unreal Engine 5</span><span class="tag">Blueprint</span><span class="tag">玩法交互</span></div><p class="aside-note">右侧视频从 UE5 PIE 录屏裁切出游戏画面；下方原始截图保留编辑器与调试信息，并展示战斗与玩家阵亡界面。</p></div><div class="fps-media work-media"><video controls preload="none" playsinline poster="media/fps_demo-poster.webp" aria-label="FPS 射击 Demo 的 UE5 PIE 实机演示"><source src="media/fps_demo.mp4" type="video/mp4">浏览器不支持视频播放。</video><div class="fps-shots"><a href="media/fps_combat.png" target="_blank" rel="noopener noreferrer"><img src="media/fps_combat.png" alt="UE5 PIE 中持枪面对僵尸的开发状态截图"><span>实机战斗截图 ↗</span></a><a href="media/fps_defeat.png" target="_blank" rel="noopener noreferrer"><img src="media/fps_defeat.png" alt="玩家阵亡与重生按钮的开发状态截图"><span>阵亡界面截图 ↗</span></a></div></div></div></article>
-      <article class="work-card alt"><div class="work-top"><div class="work-copy"><div class="count"><span class="kicker">场景交互</span><span class="meta">2024 · 大二课程项目</span></div><h3>UE5 校园漫游系统</h3><p>围绕校园的 3 栋主要建筑搭建虚拟漫游场景。用蓝图连接主菜单、建筑导航与交互触发，并完成地形、植被及场景光照布置。</p><div class="tags"><span class="tag">UE5</span><span class="tag">蓝图交互</span><span class="tag">场景搭建</span></div><p class="aside-note">点击右侧视频可观看已有演示。</p></div><div class="work-media"><video controls preload="none" playsinline poster="media/ue5_campus-poster.webp" aria-label="UE5 校园漫游演示视频"><source src="ue5_campus.mp4" type="video/mp4">浏览器不支持视频播放。</video></div></div></article>
-      <div class="mini-grid"><article class="work-card"><div class="work-media"><video controls preload="none" playsinline poster="media/ar_face-poster.webp" aria-label="AR 脸谱识别演示视频"><source src="ar_face.mp4" type="video/mp4">浏览器不支持视频播放。</video></div><div class="work-copy"><span class="kicker">AR 交互</span><h3>Unity AR 脸谱识别</h3><p>识别 6 个京剧脸谱图案并触发对应的 AR 内容展示，完成识别到模型呈现的交互流程。</p><div class="tags"><span class="tag">Unity</span><span class="tag">AR Foundation</span></div></div></article><article class="work-card"><div class="work-media"><img src="tech_hall.webp" alt="科技展厅建模效果" loading="eager"></div><div class="work-copy"><span class="kicker">三维场景</span><h3>建模与空间表达</h3><p>使用 Maya 进行建筑及室内场景建模练习，关注空间结构、材质和镜头呈现。</p><div class="tags"><span class="tag">Maya</span><span class="tag">场景建模</span></div></div></article></div>
-    </div></section>
-    <section class="section" id="tools"><div class="wrap"><div class="section-head"><div><span class="section-id">02 / GAME TOOL</span><h2>游戏相关工具</h2></div><p>这类作品体现我能把真实使用场景拆成产品流程，再做成可交付的桌面软件。</p></div><div class="tool-panel"><img class="tool-mark" src="media/locklingo-avatar.png" alt="锁语 LockLingo 图标" loading="eager"><div><span class="kicker">2026.10 - 至今 · GitHub 开源项目</span><h3>锁语 / LockLingo</h3><p>面向游戏聊天的翻译辅助工具：通过本地 OCR 识别聊天文字，结合术语词表、翻译记忆和缓存处理文本，并提供浮窗显示与输入翻译。在线翻译 API 为用户可选配置。</p><div class="tags"><span class="tag">Python</span><span class="tag">OCR</span><span class="tag">桌面应用</span><span class="tag">发布与测试</span><span class="tag">AI 辅助开发</span></div><p>我使用 GitHub 维护项目并发布版本；负责需求梳理、流程设计、调试与验收，使用 AI 编程工具辅助代码实现。项目已公开发布，已有多名用户使用。</p><p><a class="text-link" href="https://github.com/piaobo2233/deadlock-translator" target="_blank" rel="noopener noreferrer">查看 GitHub 仓库 ↗</a>　<a class="text-link" href="https://github.com/piaobo2233/deadlock-translator/releases/latest" target="_blank" rel="noopener noreferrer">查看发布版本 ↗</a></p></div></div><div class="gallery tool-gallery"><button type="button" data-full="media/locklingo-interface.webp" data-alt="锁语接收翻译界面"><img src="media/locklingo-interface.webp" alt="锁语运行状态、会话消息与翻译选项界面" loading="lazy"><span>接收翻译与功能导航 · 点击放大 ↗</span></button><button type="button" data-full="media/locklingo-region.webp" data-alt="锁语识别范围配置"><img src="media/locklingo-region.webp" alt="导入游戏截图并确认聊天区域的设置界面" loading="lazy"><span>聊天识别区域配置 · 点击放大 ↗</span></button></div></div></section>
-    <section class="section" id="visual"><div class="wrap"><div class="section-head"><div><span class="section-id">03 / VISUAL PRACTICE</span><h2>建模与动画练习</h2></div><p>补充展示空间构图、三维内容制作及动态表现能力。</p></div><div class="gallery"><button type="button" data-full="maya_building.webp" data-alt="Maya 实践楼"><img src="maya_building.webp" alt="Maya 实践楼" loading="eager"><span>01 / Maya 实践楼</span></button><button type="button" data-full="metro.webp" data-alt="地铁场景"><img src="metro.webp" alt="地铁场景" loading="eager"><span>02 / 地铁场景</span></button><button type="button" data-full="metro_compare.webp" data-alt="地铁场景对比"><img src="metro_compare.webp" alt="地铁场景对比" loading="eager"><span>03 / 地铁场景对比</span></button><button type="button" data-full="tech_hall.webp" data-alt="科技展厅"><img src="tech_hall.webp" alt="科技展厅" loading="eager"><span>04 / 科技展厅</span></button></div><div class="extras" style="margin-top:24px"><details><summary>小狐狸动画 · 点击播放</summary><video controls preload="none" playsinline poster="media/fox-poster.webp"><source src="fox.mp4" type="video/mp4"></video></details><details><summary>海洋动画 · 点击播放</summary><video controls preload="none" playsinline poster="media/ocean-poster.webp"><source src="ocean.mp4" type="video/mp4"></video></details></div></div></section>
-    <section class="section" id="contact"><div class="wrap"><div class="section-head"><div><span class="section-id">04 / CONTACT</span><h2>联系与项目仓库</h2></div><p>2027 届 · 虚拟现实技术本科 · UE5 玩法 / 客户端开发</p></div><div class="btn-row"><a class="btn btn-primary" href="https://github.com/piaobo2233/portfolio" target="_blank" rel="noopener noreferrer">作品集专用仓库 ↗</a><a class="btn btn-soft" href="https://github.com/piaobo2233/deadlock-translator" target="_blank" rel="noopener noreferrer">锁语开源仓库 ↗</a><a class="btn btn-soft" href="mailto:2427676334@qq.com">邮件联系 ↗</a></div></div></section>
+    <section id="ue5">
+      <h2>玩法项目</h2>
+      <article id="fps">
+        <h3>第一人称射击 · 双武器切换</h3>
+        <p>在 UE5 蓝图课程原型上，我扩展了两把武器的切换、配件外观差异和弹药信息同步。演示中可以看到瞄准、换弹、僵尸追击和受击反馈。</p>
+        <video controls playsinline preload="none" poster="media/fps_demo-poster.webp" src="media/fps_demo.mp4" aria-label="第一人称射击实机演示"></video>
+        <div class="links"><a href="media/fps_demo.mp4">直接打开视频</a><a href="media/fps_combat.png">战斗截图</a><a href="media/fps_defeat.png">阵亡界面</a></div>
+      </article>
+      <article id="third-person">
+        <h3>第三人称射击与机动原型</h3>
+        <p>在课程项目上参与机动规则设计、C++ 修改和调试，实现八向冲刺、滑铲和基础蹬墙跳。用动画状态机衔接移动动作，并通过蒙太奇切换持枪与空手姿态。</p>
+        <div class="links"><a href="media/tps-state-machine.webp">查看动画状态机</a><a href="media/tps-animation-graph.webp">查看姿态混合图</a></div>
+      </article>
+    </section>
+    <section id="tools">
+      <h2>锁语 · 游戏聊天翻译工具</h2>
+      <p>用本地 OCR 识别游戏聊天，将术语词表、翻译记忆和缓存用于翻译，在浮窗显示结果，也支持输入翻译。我负责需求、操作流程、调试验收和 GitHub 版本发布，使用 AI 编程工具辅助实现。</p>
+      <div class="links"><a href="media/locklingo-interface.webp">翻译界面</a><a href="media/locklingo-region.webp">识别范围设置</a><a href="https://github.com/piaobo2233/deadlock-translator">源代码</a><a href="https://github.com/piaobo2233/deadlock-translator/releases/latest">发布版本</a></div>
+    </section>
+    <section id="visual">
+      <h2>场景与动画</h2>
+      <article>
+        <h3>UE5 校园漫游</h3>
+        <p>围绕三栋校园建筑搭建场景，布置地形、植被和光照，用蓝图连接主菜单、建筑导航与交互触发。</p>
+        <div class="links"><a href="ue5_campus.mp4">观看校园漫游</a></div>
+      </article>
+      <article>
+        <h3>Unity AR 脸谱识别</h3>
+        <p>用 AR Foundation 识别六个京剧脸谱图案，扫描后展示对应的三维内容。</p>
+        <div class="links"><a href="ar_face.mp4">观看识别演示</a></div>
+      </article>
+      <article>
+        <h3>三维建模与动画练习</h3>
+        <div class="gallery">
+          <a href="maya_building.webp"><img loading="lazy" src="maya_building.webp" alt=""><span>Maya 实践楼</span></a>
+          <a href="metro.webp"><img loading="lazy" src="metro.webp" alt=""><span>地铁场景</span></a>
+          <a href="metro_compare.webp"><img loading="lazy" src="metro_compare.webp" alt=""><span>地铁场景对比</span></a>
+          <a href="tech_hall.webp"><img loading="lazy" src="tech_hall.webp" alt=""><span>科技展厅</span></a>
+        </div>
+        <div class="links"><a href="fox.mp4">观看小狐狸动画</a><a href="ocean.mp4">观看海洋动画</a></div>
+      </article>
+    </section>
   </main>
-  <footer class="foot"><div class="wrap foot-inner"><p><span class="serif">陈帅</span> · UE5 作品集 · 2026</p><p><a href="mailto:2427676334@qq.com">2427676334@qq.com</a> · <a href="https://github.com/piaobo2233" target="_blank" rel="noopener noreferrer">GitHub</a></p></div></footer>
-  <dialog id="lightbox" aria-label="查看作品原图"><button type="button" aria-label="关闭大图">关闭 ×</button><img alt=""></dialog>
-  <script>
-    const dialog=document.getElementById('lightbox');const full=dialog.querySelector('img');document.querySelectorAll('[data-full]').forEach(button=>button.addEventListener('click',()=>{full.src=button.dataset.full;full.alt=button.dataset.alt;dialog.showModal()}));dialog.querySelector('button').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close()});dialog.addEventListener('close',()=>{full.removeAttribute('src')});
-  </script>
+  <footer id="contact">
+    <h2>联系</h2>
+    <div class="links"><a href="mailto:2427676334@qq.com">2427676334@qq.com</a><a href="https://github.com/piaobo2233">GitHub 主页</a><a href="https://github.com/piaobo2233/portfolio">作品集仓库</a></div>
+  </footer>
 </body>
 </html>
